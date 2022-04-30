@@ -30,3 +30,6 @@ DEV:
   DEBUG: false
 
 ```
+
+## Settings description:
+Soon...
