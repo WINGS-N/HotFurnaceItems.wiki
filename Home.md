@@ -1,6 +1,6 @@
 # Links
 
-* [SpigotMC](https://www.spigotmc.org/resources/hotfurnaceitems.101747/)
+* [SpigotMC](https://www.spigotmc.org/resources/hotfurnaceitems-realistic-furnace.101747/)
 * [Releases](https://github.com/WINGS07/HotFurnaceItems/releases/)
 * [BugReport/Suggestion](https://github.com/WINGS07/HotFurnaceItems/issues)
 
